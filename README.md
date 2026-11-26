@@ -7,7 +7,9 @@ DeepSeek Harness 桌面版的 Windows x64 镜像分发仓库。文件通过 [Rel
 | 文件 | 大小 | 说明 |
 | --- | --- | --- |
 | `deepseek-harness-0.2.2-rc.5-win-x64.exe` | 299,593,552 B (285.71 MiB) | 官方安装包，双击按向导安装 |
-| `DeepSeek Harness.rar` | 307,128,617 B (292.9 MiB) | 免安装版：完整程序目录打包（7883 个文件，解压后约 1.08 GB），解压后双击 `DeepSeek Harness.exe` 运行 |
+| `DeepSeek.Harness.rar` | 307,128,617 B (292.9 MiB) | 免安装版：完整程序目录打包（7883 个文件，解压后约 1.08 GB），解压后双击 `DeepSeek Harness.exe` 运行 |
+
+> 注：GitHub 会把 Release 附件名中的空格替换为点，实际下载名为 `DeepSeek.Harness.rar`，与本地文件内容完全一致（SHA256 已核对）。
 
 ## SHA256 校验
 
