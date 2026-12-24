@@ -10,7 +10,7 @@ DeepSeek Harness 桌面版的 Windows x64 镜像分发仓库。文件通过 [Rel
 | --- | --- | --- |
 | `deepseek-harness-0.3.0-rc.5-win-x64.exe` | 312,752,944 B (298.26 MiB) | 官方安装包，双击按向导安装 |
 | `DeepSeek-Harness-0.3.0-rc.5-win-x64.rar` | 301,476,385 B (287.51 MiB) | 免安装版：安装目录原样打包（8036 个文件，解压后约 1.1 GB），解压后双击 `DeepSeek Harness.exe` 运行 |
-| `DSH电脑操作MCP-其他Agent执行手册-2026-12-25.md` | 21,933 B | 其他 Agent 接入 DSH「自动电脑操作」MCP 的执行手册，也保存在仓库源码里：[docs/](docs/DSH电脑操作MCP-其他Agent执行手册-2026-12-25.md) |
+| `DSH-CUA-MCP-manual-2026-12-25.md` | 21,933 B | 其他 Agent 接入 DSH「自动电脑操作」MCP 的执行手册；源码同名中文版在 [docs/DSH电脑操作MCP-其他Agent执行手册-2026-12-25.md](docs/DSH电脑操作MCP-其他Agent执行手册-2026-12-25.md)（GitHub 会清洗 Release 附件名中的中文，故附件用英文名） |
 
 旧版本仍保留在 Releases 中：[v0.3.0-rc.4](../../releases/tag/v0.3.0-rc.4)、[v0.3.0-rc.1](../../releases/tag/v0.3.0-rc.1)、[v0.2.2-rc.5](../../releases/tag/v0.2.2-rc.5)
 
@@ -23,7 +23,7 @@ DeepSeek Harness 桌面版的 Windows x64 镜像分发仓库。文件通过 [Rel
 ```text
 1120cc9f3b0f3e115605cce5405c8786edacf31c406aa578e9baac1e51c0b83e  deepseek-harness-0.3.0-rc.5-win-x64.exe
 ddbee1864e45790d4b7fe8e67058afa8caf4d491c1170a16d565275f7afdf109  DeepSeek-Harness-0.3.0-rc.5-win-x64.rar
-316d8c561ccb7d32c1a0eb9fd68f0b414b33e306301f36efbba3c6e02965a1b4  DSH电脑操作MCP-其他Agent执行手册-2026-12-25.md
+316d8c561ccb7d32c1a0eb9fd68f0b414b33e306301f36efbba3c6e02965a1b4  DSH-CUA-MCP-manual-2026-12-25.md
 ```
 
 PowerShell 校验：
